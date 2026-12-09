@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+saved_projects/
+*.log
+.env
